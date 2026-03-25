@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzeria Bella Napoli - Menu</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background-color: #e63946;
+            color: white;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .menu-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .pizza-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .pizza-card:hover {
+            transform: translateY(-5px);
+        }
+        .pizza-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #ddd;
+        }
+        .pizza-info {
+            padding: 20px;
+        }
+        .pizza-name {
+            font-size: 1.5rem;
+            margin: 0 0 10px 0;
+            color: #1d3557;
+        }
+        .ingredients {
+            font-style: italic;
+            color: #666;
+            font-size: 0.9rem;
+            height: 40px;
+            margin-bottom: 15px;
+        }
+        .price {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #e63946;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍕 Pizzeria Bella Napoli</h1>
+    <p>L'autentico sapore della tradizione</p>
+</header>
+
+<div class="menu-container">
+    <div class="pizza-card">
+        <img src="https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?auto=format&fit=crop&w=400&q=80" alt="Margherita" class="pizza-image">
+        <div class="pizza-info">
+            <h2 class="pizza-name">Margherita DOC</h2>
+            <p class="ingredients">Pomodoro San Marzano, mozzarella di bufala, basilico fresco, olio EVO.</p>
+            <span class="price">€ 8,50</span>
+        </div>
+    </div>
+
+    <div class="pizza-card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=400&q=80" alt="Diavola" class="pizza-image">
+        <div class="pizza-info">
+            <h2 class="pizza-name">Diavola Caliente</h2>
+            <p class="ingredients">Pomodoro, mozzarella, salame piccante calabrese, 'nduja, olive nere.</p>
+            <span class="price">€ 10,00</span>
+        </div>
+    </div>
+
+    <div class="pizza-card">
+        <img src="https://images.unsplash.com/photo-1573821663912-569905455b1c?auto=format&fit=crop&w=400&q=80" alt="Quattro Formaggi" class="pizza-image">
+        <div class="pizza-info">
+            <h2 class="pizza-name">Quattro Formaggi</h2>
+            <p class="ingredients">Mozzarella, gorgonzola DOP, fontina, parmigiano reggiano 24 mesi.</p>
+            <span class="price">€ 11,00</span>
+        </div>
+    </div>
+
+    <div class="pizza-card">
+        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=400&q=80" alt="Vegetariana" class="pizza-image">
+        <div class="pizza-info">
+            <h2 class="pizza-name">Ortolana</h2>
+            <p class="ingredients">Pomodoro, mozzarella, zucchine grigliate, melanzane, peperoni, mais.</p>
+            <span class="price">€ 9,50</span>
+        </div>
+    </div>
+
+    <div class="pizza-card">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=400&q=80" alt="Capricciosa" class="pizza-image">
+        <div class="pizza-info">
+            <h2 class="pizza-name">Capricciosa</h2>
+            <p class="ingredients">Pomodoro, mozzarella, prosciutto cotto, funghi, carciofini, uovo sodo.</p>
+            <span class="price">€ 10,50</span>
+        </div>
+    </div>
+
+    <div class="pizza-card">
+        <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=400&q=80" alt="Tartufata" class="pizza-image">
+        <div class="pizza-info">
+            <h2 class="pizza-name">La Tartufata</h2>
+            <p class="ingredients">Crema di tartufo bianco, mozzarella, funghi porcini, scaglie di grana.</p>
+            <span class="price">€ 13,00</span>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
